@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 20px;
+    /* Degradado de morado oscuro a rojo vertical */
+    background: linear-gradient(to bottom, #660066, #cc0000); /* Morado oscuro arriba, rojo oscuro abajo */
+    color: white; /* Texto blanco para contraste */
+    min-height: 100vh; /* Cubrir toda la altura de la pantalla */
+}
+
+input, button {
+    padding: 10px;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+input {
+    background: rgba(255, 255, 255, 0.8); /* Fondo semi-transparente para inputs */
+    color: black;
+}
+
+button {
+    background: #ff6666; /* Rojo medio para el botón */
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #cc0000; /* Rojo oscuro al pasar el mouse */
+}
+
+#resultado {
+    margin-top: 20px;
+    font-size: 18px;
+    background: rgba(255, 255, 255, 0.9); /* Fondo semi-transparente para el resultado */
+    padding: 10px;
+    border-radius: 5px;
+    color: black; /* Texto negro para legibilidad */
+}

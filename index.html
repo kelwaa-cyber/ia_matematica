@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>IA Matemática Científica</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Incluir Math.js para expresiones -->
+    <script src="https://unpkg.com/mathjs@11.9.1/lib/browser/math.js"></script>
+    <!-- Incluir Nerdamer.js para ecuaciones y expresiones simbólicas -->
+    <script src="https://cdn.jsdelivr.net/npm/nerdamer@1.1.13/nerdamer.core.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/nerdamer@1.1.13/Algebra.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/nerdamer@1.1.13/Calculus.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/nerdamer@1.1.13/Solve.js"></script>
+</head>
+<body>
+    <h1>IA Matemática Científica</h1>
+    <p>Ingresa una expresión (ej. sin(30 deg) + 2^3) o ecuación (ej. 2x - 8 - 9 = 4). Usa 'x' como variable para ecuaciones.</p>
+    <input type="text" id="input" placeholder="Ejemplo: sin(30 deg) + sqrt(4) o 2x - 8 - 9 = 4">
+    <button onclick="calcular()">Calcular</button>
+    <div id="resultado"></div>
+    <script src="script.js"></script>
+</body>
+</html>
